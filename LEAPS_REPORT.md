@@ -1,21 +1,21 @@
-QQQ LEAPS Daily Report  2026-11-24
+QQQ LEAPS Daily Report  2026-11-25
 ────────────────────────────────────────────────────────────
-  QQQ    $    638.10
-  Vol         41.3%  (30-day realized)
+  QQQ    $    633.93
+  Vol         41.1%  (30-day realized)
   NAV    $   100,000  (LEAPS_NAV budget)
 ────────────────────────────────────────────────────────────
 
-  SIGNAL: BUY  —  MACD divergence + VIX elevated  (strength 0.33)
+  SIGNAL: BUY  —  MACD divergence + VIX elevated  (strength 0.37)
 
   Recommended trade:
-    Expiry   2028-01-28  (~430 DTE)
-    Strike   $701.9  (delta ~0.5)
-    Premium  ~$100.26
-    Lots     1 contracts  (lot_pct 13%)
-    Cost     ~$10,026
+    Expiry   2028-01-29  (~430 DTE)
+    Strike   $697.3  (delta ~0.5)
+    Premium  ~$98.96
+    Lots     1 contracts  (lot_pct 14%)
+    Cost     ~$9,896
 
   After filling, add to positions.json:
-  {"entry_date":"2026-11-24","expiry_date":"2028-01-28","strike":701.9,"entry_premium":<ACTUAL_FILL>,"contracts":1}
+  {"entry_date":"2026-11-25","expiry_date":"2028-01-29","strike":697.3,"entry_premium":<ACTUAL_FILL>,"contracts":1}
 
 ────────────────────────────────────────────────────────────
   Open Positions (0)
