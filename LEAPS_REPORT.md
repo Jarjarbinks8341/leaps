@@ -1,7 +1,7 @@
-QQQ LEAPS Daily Report  2026-12-04
+QQQ LEAPS Daily Report  2026-12-07
 ────────────────────────────────────────────────────────────
-  QQQ    $    654.41
-  Vol         41.8%  (30-day realized)
+  QQQ    $    644.16
+  Vol         42.0%  (30-day realized)
   NAV    $   100,000  (LEAPS_NAV budget)
 ────────────────────────────────────────────────────────────
 
