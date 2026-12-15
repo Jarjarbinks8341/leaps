@@ -1,11 +1,11 @@
-QQQ LEAPS Daily Report  2026-12-11
+QQQ LEAPS Daily Report  2026-12-14
 ────────────────────────────────────────────────────────────
-  QQQ    $    640.57
-  Vol         42.7%  (30-day realized)
+  QQQ    $    631.80
+  Vol         41.7%  (30-day realized)
   NAV    $   100,000  (LEAPS_NAV budget)
 ────────────────────────────────────────────────────────────
 
-  SIGNAL: WAIT  —  no MACD divergence | VIX not elevated
+  SIGNAL: WAIT  —  no MACD divergence
 
 ────────────────────────────────────────────────────────────
   Open Positions (0)

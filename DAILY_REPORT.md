@@ -1,96 +1,96 @@
-# QQQ LEAPS Signal -- 2026-12-11
+# QQQ LEAPS Signal -- 2026-12-15
 
 **Verdict: BUY**
 
 ## Market snapshot
-- Price: $632.60  |  MA50: $690.73  |  MA200: $685.95  |  RSI14: 46.9
-- 52w high: $759.66  |  Drawdown: -16.7%
-- ATM IV30 (2027-01-08): 0.1%
+- Price: $631.80  |  MA50: $686.34  |  MA200: $686.23  |  RSI14: 43.0
+- 52w high: $759.66  |  Drawdown: -16.8%
+- ATM IV30 (2027-01-15): 0.0%
 
 ## Entry checklist
-- PASS -- Price cheap: drawdown -16.7% (need <=-10%) OR price $632.60 <= MA200x1.02 $699.67
-- PASS -- IV30 percentile 3% < 25 (n=146)
+- PASS -- Price cheap: drawdown -16.8% (need <=-10%) OR price $631.80 <= MA200x1.02 $699.96
+- PASS -- IV30 percentile 0% < 25 (n=147)
 - PASS -- No earnings in 14d
-- PASS -- RSI14 46.9 < 50 (momentum not extended)
+- PASS -- RSI14 43.0 < 50 (momentum not extended)
 
 ## LEAPS candidate: unavailable (no option chain returned)
 
 ---
 
-# AAPL LEAPS Signal -- 2026-12-11
+# AAPL LEAPS Signal -- 2026-12-15
 
 **Verdict: WAIT**
 
 ## Market snapshot
-- Price: $341.43  |  MA50: $345.80  |  MA200: $308.63  |  RSI14: 43.1
-- 52w high: $358.54  |  Drawdown: -4.8%
-- ATM IV30 (2027-01-08): 0.0%
+- Price: $332.67  |  MA50: $345.95  |  MA200: $309.30  |  RSI14: 34.1
+- 52w high: $358.54  |  Drawdown: -7.2%
+- ATM IV30 (2027-01-15): 0.8%
 
 ## Entry checklist
-- FAIL -- Price cheap: drawdown -4.8% (need <=-10%) OR price $341.43 <= MA200x1.02 $314.80
-- PASS -- IV30 percentile 0% < 25 (n=144)
+- FAIL -- Price cheap: drawdown -7.2% (need <=-10%) OR price $332.67 <= MA200x1.02 $315.49
+- PASS -- IV30 percentile 3% < 25 (n=145)
 - PASS -- No earnings in 14d
-- PASS -- RSI14 43.1 < 50 (momentum not extended)
+- PASS -- RSI14 34.1 < 50 (momentum not extended)
 
 ## LEAPS candidate (delta ~= 0.80)
-- Expiration: 2029-01-19 (770 DTE)
-- Strike: $35  |  Delta: 0.98  |  IV: 122.5%
+- Expiration: 2029-01-19 (766 DTE)
+- Strike: $35  |  Delta: 0.97  |  IV: 166.2%
 - Quote: bid $311.00 / ask $316.00 / mid $313.50
-- Intrinsic $306.43 + Extrinsic $7.07
-- Annualized extrinsic cost: 0.98%
+- Intrinsic $297.67 + Extrinsic $15.83
+- Annualized extrinsic cost: 2.27%
 
 ---
 
-# MSFT LEAPS Signal -- 2026-12-11
+# MSFT LEAPS Signal -- 2026-12-15
 
 **Verdict: BUY**
 
 ## Market snapshot
-- Price: $441.60  |  MA50: $512.50  |  MA200: $448.44  |  RSI14: 30.0
-- 52w high: $555.80  |  Drawdown: -20.5%
-- ATM IV30 (2027-01-08): 0.0%
+- Price: $428.19  |  MA50: $509.25  |  MA200: $448.81  |  RSI14: 25.9
+- 52w high: $555.80  |  Drawdown: -23.0%
+- ATM IV30 (2027-01-15): 0.4%
 
 ## Entry checklist
-- PASS -- Price cheap: drawdown -20.5% (need <=-10%) OR price $441.60 <= MA200x1.02 $457.41
-- PASS -- IV30 percentile 0% < 25 (n=144)
+- PASS -- Price cheap: drawdown -23.0% (need <=-10%) OR price $428.19 <= MA200x1.02 $457.78
+- PASS -- IV30 percentile 3% < 25 (n=145)
 - PASS -- No earnings in 14d
-- PASS -- RSI14 30.0 < 50 (momentum not extended)
+- PASS -- RSI14 25.9 < 50 (momentum not extended)
 
 ## LEAPS candidate: unavailable (no option chain returned)
 
 ---
 
-# BRK-B LEAPS Signal -- 2026-12-11
+# BRK-B LEAPS Signal -- 2026-12-15
 
 **Verdict: WAIT**
 
 ## Market snapshot
-- Price: $563.55  |  MA50: $554.49  |  MA200: $507.54  |  RSI14: 41.8
-- 52w high: $592.94  |  Drawdown: -5.0%
-- ATM IV30 (2027-01-08): 0.2%
+- Price: $561.38  |  MA50: $556.87  |  MA200: $508.11  |  RSI14: 39.2
+- 52w high: $592.94  |  Drawdown: -5.3%
+- ATM IV30 (2027-01-15): 0.0%
 
 ## Entry checklist
-- FAIL -- Price cheap: drawdown -5.0% (need <=-10%) OR price $563.55 <= MA200x1.02 $517.69
-- PASS -- IV30 percentile 1% < 25 (n=144)
-- PASS -- RSI14 41.8 < 50 (momentum not extended)
+- FAIL -- Price cheap: drawdown -5.3% (need <=-10%) OR price $561.38 <= MA200x1.02 $518.28
+- PASS -- IV30 percentile 0% < 25 (n=145)
+- PASS -- RSI14 39.2 < 50 (momentum not extended)
 
 ## LEAPS candidate: unavailable (no option chain returned)
 
 ---
 
-# META LEAPS Signal -- 2026-12-11
+# META LEAPS Signal -- 2026-12-15
 
 **Verdict: WAIT**
 
 ## Market snapshot
-- Price: $649.34  |  MA50: $655.27  |  MA200: $627.28  |  RSI14: 62.9
-- 52w high: $777.59  |  Drawdown: -16.5%
-- ATM IV30 (2027-01-08): 0.1%
+- Price: $659.14  |  MA50: $653.12  |  MA200: $627.49  |  RSI14: 65.3
+- 52w high: $777.59  |  Drawdown: -15.2%
+- ATM IV30 (2027-01-15): 0.1%
 
 ## Entry checklist
-- PASS -- Price cheap: drawdown -16.5% (need <=-10%) OR price $649.34 <= MA200x1.02 $639.83
-- PASS -- IV30 percentile 1% < 25 (n=141)
+- PASS -- Price cheap: drawdown -15.2% (need <=-10%) OR price $659.14 <= MA200x1.02 $640.04
+- PASS -- IV30 percentile 1% < 25 (n=142)
 - PASS -- No earnings in 14d
-- FAIL -- RSI14 62.9 < 50 (momentum not extended)
+- FAIL -- RSI14 65.3 < 50 (momentum not extended)
 
 ## LEAPS candidate: unavailable (no option chain returned)
