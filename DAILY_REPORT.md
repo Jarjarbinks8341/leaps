@@ -1,116 +1,116 @@
-# QQQ LEAPS Signal -- 2026-12-22
+# QQQ LEAPS Signal -- 2026-12-23
 
 **Verdict: WAIT**
 
 ## Market snapshot
-- Price: $667.96  |  MA50: $675.11  |  MA200: $687.83  |  RSI14: 50.6
-- 52w high: $759.66  |  Drawdown: -12.1%
-- ATM IV30 (2027-01-22): 21.5%
+- Price: $675.50  |  MA50: $675.26  |  MA200: $687.87  |  RSI14: 53.3
+- 52w high: $759.66  |  Drawdown: -11.1%
+- ATM IV30 (2027-01-22): 19.9%
 
 ## Entry checklist
-- PASS -- Price cheap: drawdown -12.1% (need <=-10%) OR price $667.96 <= MA200x1.02 $701.59
-- FAIL -- IV30 percentile 40% < 25 (n=151)
+- PASS -- Price cheap: drawdown -11.1% (need <=-10%) OR price $675.50 <= MA200x1.02 $701.63
+- PASS -- IV30 percentile 19% < 25 (n=152)
 - PASS -- No earnings in 14d
-- FAIL -- RSI14 50.6 < 50 (momentum not extended)
+- FAIL -- RSI14 53.3 < 50 (momentum not extended)
 
 ## LEAPS candidate (delta ~= 0.80)
-- Expiration: 2029-06-15 (906 DTE)
-- Strike: $510  |  Delta: 0.80  |  IV: 41.3%
-- Quote: bid $236.50 / ask $241.50 / mid $239.00
-- Intrinsic $157.96 + Extrinsic $81.04
-- Annualized extrinsic cost: 4.89%
+- Expiration: 2029-06-15 (905 DTE)
+- Strike: $530  |  Delta: 0.79  |  IV: 40.5%
+- Quote: bid $229.00 / ask $234.00 / mid $231.50
+- Intrinsic $145.50 + Extrinsic $86.00
+- Annualized extrinsic cost: 5.14%
 
 ---
 
-# AAPL LEAPS Signal -- 2026-12-22
+# AAPL LEAPS Signal -- 2026-12-23
 
 **Verdict: WAIT**
 
 ## Market snapshot
-- Price: $342.15  |  MA50: $345.62  |  MA200: $311.48  |  RSI14: 42.2
-- 52w high: $358.54  |  Drawdown: -4.6%
-- ATM IV30 (2027-01-22): 23.0%
+- Price: $342.34  |  MA50: $345.63  |  MA200: $311.48  |  RSI14: 42.4
+- 52w high: $358.54  |  Drawdown: -4.5%
+- ATM IV30 (2027-01-22): 22.1%
 
 ## Entry checklist
-- FAIL -- Price cheap: drawdown -4.6% (need <=-10%) OR price $342.15 <= MA200x1.02 $317.71
-- PASS -- IV30 percentile 10% < 25 (n=149)
+- FAIL -- Price cheap: drawdown -4.5% (need <=-10%) OR price $342.34 <= MA200x1.02 $317.71
+- PASS -- IV30 percentile 7% < 25 (n=150)
 - PASS -- No earnings in 14d
-- PASS -- RSI14 42.2 < 50 (momentum not extended)
+- PASS -- RSI14 42.4 < 50 (momentum not extended)
 
 ## LEAPS candidate (delta ~= 0.80)
-- Expiration: 2029-01-19 (759 DTE)
-- Strike: $260  |  Delta: 0.81  |  IV: 42.2%
-- Quote: bid $117.45 / ask $120.10 / mid $118.78
-- Intrinsic $82.15 + Extrinsic $36.62
-- Annualized extrinsic cost: 5.15%
+- Expiration: 2029-01-19 (758 DTE)
+- Strike: $260  |  Delta: 0.80  |  IV: 43.1%
+- Quote: bid $118.60 / ask $121.55 / mid $120.07
+- Intrinsic $82.34 + Extrinsic $37.74
+- Annualized extrinsic cost: 5.31%
 
 ---
 
-# MSFT LEAPS Signal -- 2026-12-22
+# MSFT LEAPS Signal -- 2026-12-23
 
 **Verdict: WAIT**
 
 ## Market snapshot
-- Price: $457.57  |  MA50: $498.63  |  MA200: $449.88  |  RSI14: 43.5
-- 52w high: $555.80  |  Drawdown: -17.7%
-- ATM IV30 (2027-01-22): 31.0%
+- Price: $459.04  |  MA50: $498.66  |  MA200: $449.89  |  RSI14: 44.0
+- 52w high: $555.80  |  Drawdown: -17.4%
+- ATM IV30 (2027-01-22): 29.4%
 
 ## Entry checklist
-- PASS -- Price cheap: drawdown -17.7% (need <=-10%) OR price $457.57 <= MA200x1.02 $458.88
-- FAIL -- IV30 percentile 46% < 25 (n=149)
+- PASS -- Price cheap: drawdown -17.4% (need <=-10%) OR price $459.04 <= MA200x1.02 $458.89
+- FAIL -- IV30 percentile 37% < 25 (n=150)
 - PASS -- No earnings in 14d
-- PASS -- RSI14 43.5 < 50 (momentum not extended)
+- PASS -- RSI14 44.0 < 50 (momentum not extended)
 
 ## LEAPS candidate (delta ~= 0.80)
-- Expiration: 2029-06-15 (906 DTE)
-- Strike: $350  |  Delta: 0.80  |  IV: 45.4%
-- Quote: bid $172.50 / ask $174.20 / mid $173.35
-- Intrinsic $107.57 + Extrinsic $65.78
-- Annualized extrinsic cost: 5.80%
+- Expiration: 2029-06-15 (905 DTE)
+- Strike: $350  |  Delta: 0.80  |  IV: 45.5%
+- Quote: bid $173.20 / ask $175.35 / mid $174.27
+- Intrinsic $109.04 + Extrinsic $65.23
+- Annualized extrinsic cost: 5.74%
 
 ---
 
-# BRK-B LEAPS Signal -- 2026-12-22
+# BRK-B LEAPS Signal -- 2026-12-23
 
 **Verdict: WAIT**
 
 ## Market snapshot
-- Price: $584.21  |  MA50: $564.01  |  MA200: $510.47  |  RSI14: 55.9
-- 52w high: $592.94  |  Drawdown: -1.5%
-- ATM IV30 (2027-01-22): 17.3%
+- Price: $586.04  |  MA50: $564.04  |  MA200: $510.48  |  RSI14: 57.0
+- 52w high: $592.94  |  Drawdown: -1.2%
+- ATM IV30 (2027-01-22): 17.9%
 
 ## Entry checklist
-- FAIL -- Price cheap: drawdown -1.5% (need <=-10%) OR price $584.21 <= MA200x1.02 $520.68
-- FAIL -- IV30 percentile 35% < 25 (n=149)
-- FAIL -- RSI14 55.9 < 50 (momentum not extended)
+- FAIL -- Price cheap: drawdown -1.2% (need <=-10%) OR price $586.04 <= MA200x1.02 $520.69
+- FAIL -- IV30 percentile 48% < 25 (n=150)
+- FAIL -- RSI14 57.0 < 50 (momentum not extended)
 
 ## LEAPS candidate (delta ~= 0.80)
-- Expiration: 2029-06-15 (906 DTE)
-- Strike: $460  |  Delta: 0.80  |  IV: 38.0%
-- Quote: bid $191.10 / ask $194.25 / mid $192.68
-- Intrinsic $124.21 + Extrinsic $68.47
-- Annualized extrinsic cost: 4.72%
+- Expiration: 2029-06-15 (905 DTE)
+- Strike: $460  |  Delta: 0.80  |  IV: 38.6%
+- Quote: bid $193.90 / ask $197.60 / mid $195.75
+- Intrinsic $126.04 + Extrinsic $69.71
+- Annualized extrinsic cost: 4.80%
 
 ---
 
-# META LEAPS Signal -- 2026-12-22
+# META LEAPS Signal -- 2026-12-23
 
 **Verdict: WAIT**
 
 ## Market snapshot
-- Price: $731.65  |  MA50: $649.55  |  MA200: $628.87  |  RSI14: 70.5
-- 52w high: $777.59  |  Drawdown: -5.9%
-- ATM IV30 (2027-01-22): 36.0%
+- Price: $730.39  |  MA50: $649.53  |  MA200: $628.87  |  RSI14: 70.3
+- 52w high: $777.59  |  Drawdown: -6.1%
+- ATM IV30 (2027-01-22): 35.0%
 
 ## Entry checklist
-- FAIL -- Price cheap: drawdown -5.9% (need <=-10%) OR price $731.65 <= MA200x1.02 $641.45
-- PASS -- IV30 percentile 24% < 25 (n=146)
+- FAIL -- Price cheap: drawdown -6.1% (need <=-10%) OR price $730.39 <= MA200x1.02 $641.44
+- PASS -- IV30 percentile 18% < 25 (n=147)
 - PASS -- No earnings in 14d
-- FAIL -- RSI14 70.5 < 50 (momentum not extended)
+- FAIL -- RSI14 70.3 < 50 (momentum not extended)
 
 ## LEAPS candidate (delta ~= 0.80)
-- Expiration: 2029-06-15 (906 DTE)
-- Strike: $550  |  Delta: 0.80  |  IV: 54.1%
-- Quote: bid $310.90 / ask $316.45 / mid $313.67
-- Intrinsic $181.65 + Extrinsic $132.02
-- Annualized extrinsic cost: 7.27%
+- Expiration: 2029-06-15 (905 DTE)
+- Strike: $550  |  Delta: 0.80  |  IV: 53.7%
+- Quote: bid $308.30 / ask $313.95 / mid $311.12
+- Intrinsic $180.39 + Extrinsic $130.73
+- Annualized extrinsic cost: 7.22%
